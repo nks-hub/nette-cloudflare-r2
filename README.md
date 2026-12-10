@@ -468,6 +468,8 @@ Contributions are welcome! For major changes, please open an issue first.
 - 🐛 **Bug reports:** [GitHub Issues](https://github.com/nks-hub/nette-cloudflare-r2/issues)
 - 📖 **Cloudflare R2:** [cloudflare.com/products/r2](https://www.cloudflare.com/products/r2/)
 
+[![GitHub stars](https://img.shields.io/github/stars/nks-hub/nette-cloudflare-r2?style=social)](https://github.com/nks-hub/nette-cloudflare-r2/stargazers)
+
 ## License
 
 MIT License — see [LICENSE](LICENSE) for details.
